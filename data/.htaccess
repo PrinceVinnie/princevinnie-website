@@ -1,0 +1,16 @@
+# Deny all access to data directory
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+
+# Older Apache versions
+Order deny,allow
+Deny from all
+
+# Prevent directory listing
+Options -Indexes
+
+# Block access to JSON files
+<FilesMatch "\.(json)$">
+    Require all denied
+</FilesMatch>

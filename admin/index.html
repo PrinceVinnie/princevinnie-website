@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Portfolio CMS</title>
+    <link rel="stylesheet" href="admin-style.css">
+</head>
+<body>
+    <!-- Login Page -->
+    <div id="loginPage" class="auth-container">
+        <div class="auth-box">
+            <h1>PrinceVinnie Portfolio CMS</h1>
+            <h2>Admin Login</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                <div id="loginError" class="error-message"></div>
+                <button type="submit" class="btn btn-primary">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Admin Dashboard -->
+    <div id="adminDashboard" class="dashboard" style="display: none;">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>Portfolio CMS</h2>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active" data-section="profile">
+                    <span class="icon">👤</span> Profile
+                </a>
+                <a href="#" class="nav-item" data-section="skills">
+                    <span class="icon">⚡</span> Skills
+                </a>
+                <a href="#" class="nav-item" data-section="experience">
+                    <span class="icon">💼</span> Experience
+                </a>
+                <a href="#" class="nav-item" data-section="education">
+                    <span class="icon">🎓</span> Education
+                </a>
+                <a href="#" class="nav-item" data-section="projects">
+                    <span class="icon">🚀</span> Projects
+                </a>
+                <a href="#" class="nav-item" data-section="certifications">
+                    <span class="icon">📜</span> Certifications
+                </a>
+                <a href="#" class="nav-item" data-section="documents">
+                    <span class="icon">📄</span> Documents
+                </a>
+                <a href="#" class="nav-item" data-section="settings">
+                    <span class="icon">⚙️</span> Settings
+                </a>
+                <a href="../test-api.html" target="_blank" class="nav-item" style="border-top: 1px solid rgba(255,255,255,0.1); margin-top: 10px; padding-top: 10px;">
+                    <span class="icon">🔧</span> API Diagnostic
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <button id="logoutBtn" class="btn btn-secondary">Logout</button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="content-header">
+                <h1 id="sectionTitle">Profile</h1>
+                <div class="header-actions">
+                    <a href="../index.html" target="_blank" class="btn btn-outline">View Site</a>
+                </div>
+            </header>
+
+            <div class="content-body">
+                <!-- Profile Section -->
+                <div id="profileSection" class="section-content">
+                    <form id="profileForm" class="content-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="profileName">Full Name</label>
+                                <input type="text" id="profileName" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="profileTitle">Professional Title</label>
+                                <input type="text" id="profileTitle" name="title" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="profileEmail">Email</label>
+                                <input type="email" id="profileEmail" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="profilePhone">Phone</label>
+                                <input type="tel" id="profilePhone" name="phone">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="profileLocation">Location</label>
+                            <input type="text" id="profileLocation" name="location">
+                        </div>
+                        <div class="form-group">
+                            <label for="profileBio">Bio</label>
+                            <textarea id="profileBio" name="bio" rows="5"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="profileAvatar">Profile Picture</label>
+                            <div class="avatar-upload-container">
+                                <div class="avatar-preview" id="avatarPreview">
+                                    <img id="avatarPreviewImg" src="" alt="Profile Picture" style="display: none;">
+                                    <span id="avatarPlaceholder">No image selected</span>
+                                </div>
+                                <div class="avatar-upload-controls">
+                                    <input type="file" id="avatarFileInput" accept="image/*" style="display: none;">
+                                    <button type="button" class="btn btn-secondary" onclick="document.getElementById('avatarFileInput').click()">
+                                        Choose Image
+                                    </button>
+                                    <input type="text" id="profileAvatar" name="avatar" placeholder="Or enter image URL" style="flex: 1; margin-left: 10px;">
+                                </div>
+                                <small class="form-hint">Upload an image or enter an image URL. Max 5MB.</small>
+                            </div>
+                        </div>
+                        <h3>Social Links</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="socialLinkedin">LinkedIn</label>
+                                <input type="url" id="socialLinkedin" name="linkedin">
+                            </div>
+                            <div class="form-group">
+                                <label for="socialGithub">GitHub</label>
+                                <input type="url" id="socialGithub" name="github">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="socialTwitter">Twitter</label>
+                                <input type="url" id="socialTwitter" name="twitter">
+                            </div>
+                            <div class="form-group">
+                                <label for="socialWebsite">Website</label>
+                                <input type="url" id="socialWebsite" name="website">
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Save Profile</button>
+                    </form>
+                </div>
+
+                <!-- Skills Section -->
+                <div id="skillsSection" class="section-content" style="display: none;">
+                    <div class="section-header">
+                        <h2>Skill Categories</h2>
+                        <button class="btn btn-primary" onclick="addSkillCategory()">Add Category</button>
+                    </div>
+                    <div id="skillsContainer"></div>
+                </div>
+
+                <!-- Experience Section -->
+                <div id="experienceSection" class="section-content" style="display: none;">
+                    <div class="section-header">
+                        <h2>Work Experience</h2>
+                        <button class="btn btn-primary" onclick="showExperienceModal()">Add Experience</button>
+                    </div>
+                    <div id="experienceContainer"></div>
+                </div>
+
+                <!-- Education Section -->
+                <div id="educationSection" class="section-content" style="display: none;">
+                    <div class="section-header">
+                        <h2>Education</h2>
+                        <button class="btn btn-primary" onclick="showEducationModal()">Add Education</button>
+                    </div>
+                    <div id="educationContainer"></div>
+                </div>
+
+                <!-- Projects Section -->
+                <div id="projectsSection" class="section-content" style="display: none;">
+                    <div class="section-header">
+                        <h2>Projects</h2>
+                        <button class="btn btn-primary" onclick="showProjectModal()">Add Project</button>
+                    </div>
+                    <div id="projectsContainer"></div>
+                </div>
+
+                <!-- Certifications Section -->
+                <div id="certificationsSection" class="section-content" style="display: none;">
+                    <div class="section-header">
+                        <h2>Certifications</h2>
+                        <button class="btn btn-primary" onclick="showCertificationModal()">Add Certification</button>
+                    </div>
+                    <div id="certificationsContainer"></div>
+                </div>
+
+                <!-- Documents Section -->
+                <div id="documentsSection" class="section-content" style="display: none;">
+                    <div class="section-header">
+                        <h2>Documents</h2>
+                        <button class="btn btn-primary" onclick="showDocumentModal()">Add Document</button>
+                    </div>
+                    <div id="documentsContainer"></div>
+                </div>
+
+                <!-- Settings Section -->
+                <div id="settingsSection" class="section-content" style="display: none;">
+                    <form id="settingsForm" class="content-form">
+                        <h3>Site Settings</h3>
+                        <div class="form-group">
+                            <label for="siteTitle">Site Title</label>
+                            <input type="text" id="siteTitle" name="title" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="siteDescription">Site Description</label>
+                            <textarea id="siteDescription" name="description" rows="3"></textarea>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="sitePrimaryColor">Primary Color</label>
+                                <input type="color" id="sitePrimaryColor" name="primaryColor">
+                            </div>
+                            <div class="form-group">
+                                <label for="siteSecondaryColor">Secondary Color</label>
+                                <input type="color" id="siteSecondaryColor" name="secondaryColor">
+                            </div>
+                        </div>
+                        <h3>Features</h3>
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="featureContactForm" name="contactForm">
+                                Enable Contact Form
+                            </label>
+                        </div>
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="featureDownloadCV" name="downloadCV">
+                                Enable CV Download
+                            </label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Save Settings</button>
+                    </form>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Success Message -->
+    <div id="successMessage" class="toast">Changes saved successfully!</div>
+
+    <script src="admin-script.js"></script>
+</body>
+</html>

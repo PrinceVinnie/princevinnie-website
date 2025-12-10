@@ -1,0 +1,236 @@
+{
+    "profile": {
+        "name": "Vincent Anari Nyambasora",
+        "title": "IT Professional & Security Specialist",
+        "email": "vincent.nyambasora@gmail.com",
+        "phone": "+97450357434",
+        "location": "Qatar",
+        "bio": "I have built strong communication, cooperation, and leadership skills through my IT background and hands-on work experience. My knowledge in setting up networks, performing regular maintenance, and troubleshooting systems has strengthened my problem-solving abilities and attention to detail. I approach every task with professionalism, responsibility, and a willingness to learn. I am a motivated candidate ready to deliver value and excel in any role.",
+        "avatar": "images\/home.png",
+        "social": {
+            "linkedin": "",
+            "github": "",
+            "twitter": "",
+            "website": ""
+        }
+    },
+    "skills": [
+        {
+            "category": "Programming Languages",
+            "items": [
+                {
+                    "name": "PHP",
+                    "level": 85
+                },
+                {
+                    "name": "Python",
+                    "level": 80
+                },
+                {
+                    "name": "JavaScript",
+                    "level": 75
+                },
+                {
+                    "name": "C++",
+                    "level": 70
+                },
+                {
+                    "name": "C",
+                    "level": 70
+                },
+                {
+                    "name": "HTML",
+                    "level": 90
+                }
+            ]
+        },
+        {
+            "category": "Technical Skills",
+            "items": [
+                {
+                    "name": "Network Setup & Configuration",
+                    "level": 90
+                },
+                {
+                    "name": "System Troubleshooting",
+                    "level": 88
+                },
+                {
+                    "name": "Database Management",
+                    "level": 80
+                },
+                {
+                    "name": "Network Security",
+                    "level": 85
+                },
+                {
+                    "name": "Web Development",
+                    "level": 82
+                },
+                {
+                    "name": "Microsoft Office",
+                    "level": 95
+                }
+            ]
+        },
+        {
+            "category": "Soft Skills",
+            "items": [
+                {
+                    "name": "Communication",
+                    "level": 95
+                },
+                {
+                    "name": "Leadership",
+                    "level": 90
+                },
+                {
+                    "name": "Problem Solving",
+                    "level": 92
+                },
+                {
+                    "name": "Team Work",
+                    "level": 93
+                },
+                {
+                    "name": "Time Management",
+                    "level": 88
+                },
+                {
+                    "name": "Multitasking",
+                    "level": 87
+                },
+                {
+                    "name": "Analytical Thinking",
+                    "level": 90
+                },
+                {
+                    "name": "Creativity and Innovation",
+                    "level": 85
+                }
+            ]
+        }
+    ],
+    "experience": [
+        {
+            "id": 2,
+            "title": "Customer Care Executive",
+            "company": "ISON Xperiences",
+            "location": "Qatar",
+            "startDate": "2024-01",
+            "endDate": "2024-12",
+            "current": false,
+            "description": "Developed strong customer relationships through professional and courteous responses, providing accurate product information and personalized attention to enhance satisfaction.",
+            "achievements": [
+                "Verified identities with KYC documents, ensuring compliance and data accuracy",
+                "Guided customers through the SIM registration process and resolved concerns",
+                "Monitored accounts for fraud, adhering to company policies",
+                "Categorized and labeled calls according to CRM guidelines to streamline processes",
+                "Achieved and surpassed daily performance targets, boosting team productivity",
+                "Collaborated with internal teams to address and resolve escalated issues efficiently"
+            ]
+        },
+        {
+            "id": 3,
+            "title": "IT Analyst",
+            "company": "Lykem Computer Services",
+            "location": "Kenya",
+            "startDate": "2020-01",
+            "endDate": "2021-05",
+            "current": false,
+            "description": "Performed the initial setup and configuration of over 15 distinct networking systems, including hardware installation, software configuration, and network security.",
+            "achievements": [
+                "Installed and configured routers, switches, and cabling to ensure optimal network performance for clients",
+                "Proactively identified and diagnosed issues in existing network and IT systems, executing timely repairs and optimizations",
+                "Enhanced system stability and efficiency, resulting in improved overall operations",
+                "Conducted daily maintenance checks on networking systems, servers, and other IT infrastructure",
+                "Led and supervised troubleshooting efforts, guiding junior IT staff in resolving complex hardware, software, and networking issues",
+                "Maintained high customer satisfaction through efficient service delivery"
+            ]
+        }
+    ],
+    "education": [
+        {
+            "id": 1,
+            "degree": "Bachelor of Information Technology",
+            "institution": "Zetech University",
+            "location": "Kenya",
+            "startDate": "2020-05",
+            "endDate": "2023-11",
+            "gpa": "Second Class (Upper Division)",
+            "description": "Completed coursework in advanced topics such as web development, programming languages, network security, database management, basic cyber security and software\/hardware engineering. Active member of the University IT Clubs including Cyber security, Networking, Hardware and Software, contributing to various tech seminars and workshops."
+        },
+        {
+            "id": 1765288122394,
+            "degree": "Kenya Certificate of Secondary Education",
+            "institution": "Nyaikuro High School",
+            "location": "Kenya",
+            "startDate": "2016-01",
+            "endDate": "2019-12",
+            "gpa": "C+",
+            "description": ""
+        }
+    ],
+    "projects": [
+        {
+            "id": 1,
+            "title": "Attendance Management System",
+            "description": "Developed a comprehensive web-based attendance management system to streamline tracking and reporting of student attendance. Enhanced administrative efficiency by reducing manual tracking errors and providing detailed attendance reports.",
+            "technologies": [
+                "PHP",
+                "HTML",
+                "CSS",
+                "Bootstrap",
+                "JavaScript",
+                "Python"
+            ],
+            "image": "images\/portfolio1.jpg",
+            "link": "",
+            "github": "",
+            "featured": true
+        },
+        {
+            "id": 2,
+            "title": "Mobile Question Application",
+            "description": "Created an interactive mobile quiz application designed to engage users with a variety of quiz formats. Improved user engagement and learning through an intuitive and enjoyable quiz experience with dynamic question presentation and scoring system.",
+            "technologies": [
+                "JavaScript"
+            ],
+            "image": "images\/portfolio2.jpg",
+            "link": "",
+            "github": "",
+            "featured": true
+        },
+        {
+            "id": 3,
+            "title": "Voting System",
+            "description": "Developed a voting system using MS Access to facilitate and manage election processes for secondary schools. Streamlined the voting process and ensured accurate and efficient election management with automated vote counting and result generation.",
+            "technologies": [
+                "MS Access"
+            ],
+            "image": "images\/portfolio3.jpg",
+            "link": "",
+            "github": "",
+            "featured": true
+        }
+    ],
+    "certifications": [
+        {
+            "id": 1,
+            "name": "Bachelor of Information Technology",
+            "issuer": "Zetech University",
+            "date": "2023-11",
+            "credentialId": "Second Class (Upper Division)",
+            "link": ""
+        }
+    ],
+    "documents": [
+        {
+            "id": 1,
+            "name": "CV\/Resume - Vincent Anari Nyambasora",
+            "type": "pdf",
+            "path": "VINCENT ANARI NYAMBASORA CV.pdf",
+            "uploadDate": "2025-12-09"
+        }
+    ]
+}

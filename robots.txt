@@ -1,0 +1,23 @@
+# Prevent search engines from indexing admin and backend
+User-agent: *
+Disallow: /admin/
+Disallow: /cms/
+Disallow: /data/
+Disallow: /images/
+Disallow: /*.json
+Disallow: /*.md
+Disallow: /*.txt
+Disallow: /test-*.html
+Disallow: /diagnostics.html
+
+# Allow main portfolio pages
+Allow: /index.html
+Allow: /*.css
+Allow: /*.js
+Allow: /VINCENT*.pdf
+
+# Prevent indexing of specific files
+Disallow: /.htaccess
+Disallow: /config.php
+Disallow: /settings.json
+Disallow: /content.json
